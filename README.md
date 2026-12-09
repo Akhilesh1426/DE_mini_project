@@ -91,7 +91,7 @@ flowchart TD
 
 ### 2. Real-Time Data Quality & Dead-Letter Queue (DLQ)
 In high-throughput food delivery streams, malformed payloads (missing order IDs, negative price tags, unregistered event types) can pollute analytics.
-* The streaming producer intentionally injects erroneous payloads into 20% of orders.
+* The streaming producer intentionally injects erroneous payloads into 10% of orders.
 * PySpark Structured Streaming evaluates schema and business validation rules on-the-fly:
   ```python
   is_valid = (
